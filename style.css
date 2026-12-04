@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+/* Enables smooth scrolling when navigation links are clicked */
+html {
+    scroll-behavior: smooth;
+}
+/* Main page  styling */
+body {
+    font-weight: bold;
+    line-height: 1.6;
+    background-color: #7270d2;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    border:0;
+}
+button , input, select{
+    font-family: inherit;
+}
+
+/*=========Button Styling=========*/
+button {
+    background-color: #fff;
+    color: #d4429a;
+    border: 1px solid #010116;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.topbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/* NETRA logo styling */
+.brand logo {
+    background: blue;
+    border-radius: 50%;
+padding: 10px;
+    
+    font-weight: bold;
+    font-size: 20px;
+}
